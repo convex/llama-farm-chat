@@ -153,7 +153,7 @@ function Messages() {
                                     ? DOMPurify.sanitize(message.message)
                                     : "🦙💬"}
                                 </Markdown>
-                              ) || "..."}
+                              )}
                     </div>
                   </div>
                   <div

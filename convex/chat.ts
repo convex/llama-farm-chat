@@ -163,7 +163,7 @@ export const getThreadMessages = userQuery({
     const thread = await threadFromUuid(ctx, args.uuid);
     if (!thread) {
       console.error("Thread not found");
-      return { page: [], continueCursor: null, isDone: true };
+      return { page: [], continueCursor: "", isDone: true };
     }
     // All chats are public for now, if you know the uuid.
     // await checkThreadAccess(ctx, thread._id, ctx.userId);
