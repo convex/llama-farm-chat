@@ -28,5 +28,6 @@
       "@convex/*": ["./convex/*"]
     }
   },
+  "include": ["src", "shared", "worker"],
   "references": [{ "path": "./tsconfig.node.json" }]
 }
